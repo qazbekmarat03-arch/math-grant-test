@@ -301,7 +301,7 @@ export default function App() {
   // --- 4. OFFER PAGE ---
   if (step === 'offer') {
     // ⚠️ ВАТСАП НӨМІРІҢІЗ (ӨЗГЕРТІҢІЗ)
-    const myPhone = "77000000000"; 
+    const myPhone = "77755851203"; 
     const whatsappLink = `https://wa.me/${myPhone}?text=Сәлеметсіз бе! Мен тест тапсырдым (Балл: ${score}). Сыйлықтарды (Видео+PDF) және 29990 курс туралы білгім келеді.`;
 
     return (
